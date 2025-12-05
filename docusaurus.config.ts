@@ -45,6 +45,14 @@ const config: Config = {
     },
   },
 
+  scripts: [
+    {
+      src: 'https://static.cloudflareinsights.com/beacon.min.js',
+      defer: true,
+      'data-cf-beacon': '{"token": "d9da5ede259b47fc86022ae1899d567d"}',
+    },
+  ],
+
   presets: [
     [
       'classic',

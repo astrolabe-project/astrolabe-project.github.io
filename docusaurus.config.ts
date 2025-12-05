@@ -118,7 +118,7 @@ const config: Config = {
       ],
     },
     footer: {
-      style: 'dark',
+      // style: 'dark',
       links: [
         /*
         {
@@ -163,7 +163,8 @@ const config: Config = {
             */
       ],
       // copyright: `Copyright © ${new Date().getFullYear()} Project Astrolabe.`,
-      copyright: `Copyright © ${new Date().getFullYear()} アストロラーベ.`,
+      copyright: `Copyright © ${new Date().getFullYear()} アストロラーベ.
+      The logo is by <a href="https://commons.wikimedia.org/wiki/File:Astrolabe_logo.svg" target="_blank" rel="noopener noreferrer">Alvesgaspar</a>, used under <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.`,
     },
     prism: {
       theme: prismThemes.github,

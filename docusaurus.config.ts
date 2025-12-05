@@ -5,8 +5,9 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'My Site',
-  tagline: 'Dinosaurs are cool',
+  // title: 'Project Astrolabe',
+  title: 'アストロラーベ',
+  // tagline: 'Dinosaurs are cool',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -15,15 +16,15 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
+  url: 'https://astrolabe-project.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
+  organizationName: 'astrolabe-project', // Usually your GitHub org/user name.
+  projectName: 'astrolabe-project.github.io', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
@@ -31,8 +32,17 @@ const config: Config = {
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: 'ja',
+    // locales: ['ja', 'en'],
+    locales: ['ja'],
+    localeConfigs: {
+      en: {
+        label: 'English',
+      },
+      ja: {
+        label: '日本語',
+      },
+    },
   },
 
   presets: [
@@ -75,29 +85,42 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'My Site',
+      // title: 'Project Astrolabe',
+      title: 'アストロラーベ',
       logo: {
-        alt: 'My Site Logo',
+        // alt: 'Project Astrolabe Logo',
+        alt: 'アストロラーベ ロゴ',
         src: 'img/logo.svg',
       },
       items: [
+        /*
         {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
           label: 'Tutorial',
         },
-        { to: '/blog', label: 'Blog', position: 'left' },
+        */
+        // { to: '/blog', label: 'log', position: 'left' },
+        { to: '/blog', label: 'ブログ', position: 'left' },
+        { to: '/links', label: 'リンク集', position: 'left' },
         {
-          href: 'https://github.com/facebook/docusaurus',
+          href: 'https://github.com/astrolabe-project',
           label: 'GitHub',
           position: 'right',
         },
+        /*
+        {
+          type: 'localeDropdown',
+          position: 'right',
+        },
+        */
       ],
     },
     footer: {
       style: 'dark',
       links: [
+        /*
         {
           title: 'Docs',
           items: [
@@ -133,12 +156,14 @@ const config: Config = {
             },
             {
               label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
+              href: 'https://github.com/astrolabe-project/astrolabe-project.github.io',
             },
           ],
         },
+            */
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      // copyright: `Copyright © ${new Date().getFullYear()} Project Astrolabe.`,
+      copyright: `Copyright © ${new Date().getFullYear()} アストロラーベ.`,
     },
     prism: {
       theme: prismThemes.github,
